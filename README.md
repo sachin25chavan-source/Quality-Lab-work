@@ -1,1 +1,4 @@
-# Quality-Lab-work
+# Smart QA Lab Android project
+This is source code, not a prebuilt APK. Build with Android Studio, JDK 17, Android SDK 35 and Gradle 8.9 (Android Gradle Plugin 8.7.3). Open this directory as a project, allow Gradle sync and install missing SDK components. If no Gradle wrapper is present, configure a local Gradle 8.9 distribution in Android Studio or generate a wrapper using `gradle wrapper --gradle-version 8.9` with Gradle installed. Then run `gradle assembleDebug` (or `./gradlew assembleDebug` after generating the wrapper). APK: app/build/outputs/apk/debug/app-debug.apk. Install on Android 8+ for testing. For distribution, create a signed release APK and test on target devices.
+
+Offline WebView prototype; local data is per device, no login, server sync or machine connection. Backup/restore via Android document picker. Export CSV for Excel. Data may be lost on uninstall or clearing app storage; back up regularly. Company approval required for real data. No build or device testing has been performed in this environment.
